@@ -1,0 +1,24 @@
+var g_data = {
+b3:[{dummy:0},
+{anchor:'cvg97',items:[{z:'	 if ( reset ) begin             // reset ',f:'../RTL/fifo.v',l:'15',c:'G',p:'100.00'}
+,{cr:'c',t:'I',z:'	 if ( reset ) begin             // reset ',f:'../RTL/fifo.v',l:'15',h:'3',c:'g'}
+,{cr:'c',t:'T',z:'	 else if( wr_en && !full_flag ) begin       // writing operation ',f:'../RTL/fifo.v',l:'24',h:'40',c:'g'}
+,{cr:'c',t:'A',z:'	 if ( reset ) begin             // reset ',f:'../RTL/fifo.v',l:'15',h:'3',c:'g'}
+]},
+{anchor:'cvg98',items:[{z:'	if( !reset && re_en && !empty_flag ) begin       // reading operation ',f:'../RTL/fifo.v',l:'33',c:'G',p:'100.00'}
+,{cr:'c',t:'I',z:'	if( !reset && re_en && !empty_flag ) begin       // reading operation ',f:'../RTL/fifo.v',l:'33',h:'24',c:'g'}
+,{cr:'c',t:'A',z:'	if( !reset && re_en && !empty_flag ) begin       // reading operation ',f:'../RTL/fifo.v',l:'33',h:'22',c:'g'}
+]}],
+b96:[{dummy:0},
+{anchor:'cvg97',items:[{z:'	 if ( reset ) begin             // reset ',f:'../RTL/fifo.v',l:'15',c:'G',p:'100.00'}
+,{cr:'c',t:'I',z:'	 if ( reset ) begin             // reset ',f:'../RTL/fifo.v',l:'15',h:'3',c:'g'}
+,{cr:'c',t:'T',z:'	 else if( wr_en && !full_flag ) begin       // writing operation ',f:'../RTL/fifo.v',l:'24',h:'40',c:'g'}
+,{cr:'c',t:'A',z:'	 if ( reset ) begin             // reset ',f:'../RTL/fifo.v',l:'15',h:'3',c:'g'}
+]},
+{anchor:'cvg98',items:[{z:'	if( !reset && re_en && !empty_flag ) begin       // reading operation ',f:'../RTL/fifo.v',l:'33',c:'G',p:'100.00'}
+,{cr:'c',t:'I',z:'	if( !reset && re_en && !empty_flag ) begin       // reading operation ',f:'../RTL/fifo.v',l:'33',h:'24',c:'g'}
+,{cr:'c',t:'A',z:'	if( !reset && re_en && !empty_flag ) begin       // reading operation ',f:'../RTL/fifo.v',l:'33',h:'22',c:'g'}
+]}],
+dummyEnd:0
+};
+processBranchesData(g_data);

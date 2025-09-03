@@ -1,0 +1,63 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/MUSKAN THAKUR/verilog practice/FIFO/SIM
+T_opt
+!s110 1741167535
+VZhzg2_C2lRPP>7@MialT_2
+04 7 4 work fifo_tb fast 0
+=1-505a65c7fa0d-67c81baf-33-13c8
+o-quiet -auto_acc_if_foreign -work work +acc
+Z1 tCvgOpt 0
+n@_opt
+OL;O;10.7c;67
+vfifo
+Z2 !s110 1741167532
+!i10b 1
+!s100 cLWX:C?cZW9gCfP^GdIPc3
+IR`M`K=SzAYW7VhG_8SbO02
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1741157055
+8..\RTL\fifo.v
+F..\RTL\fifo.v
+L0 1
+Z4 OL;L;10.7c;67
+r1
+!s85 0
+31
+Z5 !s108 1741167532.000000
+Z6 !s107 ..\TB\fifo_tb.v|..\RTL\fifo.v|
+Z7 !s90 -coveropt|3|+cover|+acc|..\RTL\fifo.v|..\TB\fifo_tb.v|
+!i113 0
+Z8 !s102 -coveropt 3 +cover
+Z9 o-coveropt 3 +cover +acc -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R1
+vfifo_tb
+R2
+!i10b 1
+!s100 R8h`?753UmBX3E58;4Pl31
+IBjQzI[Ym]P8XXFX7H?cFX3
+R3
+R0
+w1741159726
+8..\TB\fifo_tb.v
+F..\TB\fifo_tb.v
+L0 1
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!i113 0
+R8
+R9
+R1

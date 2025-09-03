@@ -1,0 +1,2 @@
+../RTL/fifo.v
+../TB/fifo_tb.v

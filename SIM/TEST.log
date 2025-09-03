@@ -1,0 +1,26 @@
+# vsim -coverage -voptargs="+acc" fifo_tb -c -do "coverage save -onexit -directive -cvg -codeall ALU_TEST_cov.ucdb; run -all; exit" -l TEST.log 
+# Start time: 15:08:54 on Mar 05,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# //  Questa Sim-64
+# //  Version 10.7c win64 Aug 18 2018
+# //
+# //  Copyright 1991-2018 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  QuestaSim and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# Loading work.fifo_tb(fast)
+# Loading work.fifo(fast)
+# coverage save -onexit -directive -cvg -codeall ALU_TEST_cov.ucdb
+#  run -all
+# ** Note: $finish    : ../TB/fifo_tb.v(81)
+#    Time: 188 ns  Iteration: 1  Instance: /fifo_tb
+# Saving coverage database on exit...
+# End time: 15:08:57 on Mar 05,2025, Elapsed time: 0:00:03
+# Errors: 0, Warnings: 0

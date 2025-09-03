@@ -1,0 +1,91 @@
+var g_data = {
+z95:{prod:'Questa',reporttype:'in',scopes:[{s:'4',b:'1',val:'fifo_tb'},{link:'z.htm?f=1&s=95',val:'delay'}],lang:'Verilog',src:{z:'../TB/fifo_tb.v'},summaryTables:{loctable:{
+headers:['Coverage Type', 'Bins', 'Hits', 'Misses', 'Weight', '% Hit', 'Coverage'],
+totalhits:{class:'odd_r', val:'100.00%'},avgw:{class:'bgGreen', val:'100.00%'},
+data:[
+{link:{class:'odd',val:'s.htm?f=1&s=95,Statements'},tb:{class:'odd_r', val:'2'},cb:{class:'odd_r', val:'2'},ms:{class:'odd_r', val:'0'},wt:{class:'odd_r', val:'1'},hp:{class:'odd_r', val:'100.00%'},cp:{class:'bgGreen', val:'100.00%'}}
+]
+}
+}
+},
+z3:{prod:'Questa',reporttype:'du',duname:'work.fifo',lang:'Verilog',src:{z:'../RTL/fifo.v'},summaryTables:{loctable:{
+headers:['Coverage Type', 'Bins', 'Hits', 'Misses', 'Weight', '% Hit', 'Coverage'],
+totalhits:{class:'odd_r', val:'56.49%'},avgw:{class:'bgYellow', val:'89.53%'},
+data:[
+{link:{class:'odd',val:'s.htm?f=1&s=3,Statements'},tb:{class:'odd_r', val:'13'},cb:{class:'odd_r', val:'13'},ms:{class:'odd_r', val:'0'},wt:{class:'odd_r', val:'1'},hp:{class:'odd_r', val:'100.00%'},cp:{class:'bgGreen', val:'100.00%'}}
+,{link:{class:'even',val:'b.htm?f=1&s=3,Branches'},tb:{class:'even_r', val:'5'},cb:{class:'even_r', val:'5'},ms:{class:'even_r', val:'0'},wt:{class:'even_r', val:'1'},hp:{class:'even_r', val:'100.00%'},cp:{class:'bgGreen', val:'100.00%'}}
+,{link:{class:'odd',val:'e.htm?f=1&s=3,FEC Expressions'},tb:{class:'odd_r', val:'3'},cb:{class:'odd_r', val:'3'},ms:{class:'odd_r', val:'0'},wt:{class:'odd_r', val:'1'},hp:{class:'odd_r', val:'100.00%'},cp:{class:'bgGreen', val:'100.00%'}}
+,{link:{class:'even',val:'c.htm?f=1&s=3,FEC Conditions'},tb:{class:'even_r', val:'5'},cb:{class:'even_r', val:'5'},ms:{class:'even_r', val:'0'},wt:{class:'even_r', val:'1'},hp:{class:'even_r', val:'100.00%'},cp:{class:'bgGreen', val:'100.00%'}}
+,{link:{class:'odd',val:'t.htm?f=1&s=3,Toggles'},tb:{class:'odd_r', val:'128'},cb:{class:'odd_r', val:'61'},ms:{class:'odd_r', val:'67'},wt:{class:'odd_r', val:'1'},hp:{class:'odd_r', val:'47.65%'},cp:{class:'bgRed', val:'47.65%'}}
+]
+}
+}
+},
+z96:{prod:'Questa',reporttype:'in',scopes:[{s:'4',b:'1',val:'fifo_tb'},{link:'z.htm?f=1&s=96',val:'dut'}],du:{val:'work.fifo',link:'z.htm?f=1&s=96'},lang:'Verilog',src:{z:'../TB/fifo_tb.v'},summaryTables:{loctable:{
+headers:['Coverage Type', 'Bins', 'Hits', 'Misses', 'Weight', '% Hit', 'Coverage'],
+totalhits:{class:'odd_r', val:'56.49%'},avgw:{class:'bgYellow', val:'89.53%'},
+data:[
+{link:{class:'odd',val:'s.htm?f=1&s=96,Statements'},tb:{class:'odd_r', val:'13'},cb:{class:'odd_r', val:'13'},ms:{class:'odd_r', val:'0'},wt:{class:'odd_r', val:'1'},hp:{class:'odd_r', val:'100.00%'},cp:{class:'bgGreen', val:'100.00%'}}
+,{link:{class:'even',val:'b.htm?f=1&s=96,Branches'},tb:{class:'even_r', val:'5'},cb:{class:'even_r', val:'5'},ms:{class:'even_r', val:'0'},wt:{class:'even_r', val:'1'},hp:{class:'even_r', val:'100.00%'},cp:{class:'bgGreen', val:'100.00%'}}
+,{link:{class:'odd',val:'e.htm?f=1&s=96,FEC Expressions'},tb:{class:'odd_r', val:'3'},cb:{class:'odd_r', val:'3'},ms:{class:'odd_r', val:'0'},wt:{class:'odd_r', val:'1'},hp:{class:'odd_r', val:'100.00%'},cp:{class:'bgGreen', val:'100.00%'}}
+,{link:{class:'even',val:'c.htm?f=1&s=96,FEC Conditions'},tb:{class:'even_r', val:'5'},cb:{class:'even_r', val:'5'},ms:{class:'even_r', val:'0'},wt:{class:'even_r', val:'1'},hp:{class:'even_r', val:'100.00%'},cp:{class:'bgGreen', val:'100.00%'}}
+,{link:{class:'odd',val:'t.htm?f=1&s=96,Toggles'},tb:{class:'odd_r', val:'128'},cb:{class:'odd_r', val:'61'},ms:{class:'odd_r', val:'67'},wt:{class:'odd_r', val:'1'},hp:{class:'odd_r', val:'47.65%'},cp:{class:'bgRed', val:'47.65%'}}
+]
+}
+}
+},
+z4:{prod:'Questa',reporttype:'in',scopes:[{link:'z.htm?f=1&s=4',val:'fifo_tb'}],du:{val:'work.fifo_tb',link:'z.htm?f=1&s=4'},lang:'Verilog',src:{z:'../TB/fifo_tb.v'},summaryTables:{
+headers:['Statement', 'Branch', 'FEC Expression', 'FEC Condition', 'Toggle'],
+instances:[{parent:'0',ln:'TOTAL',covs:[{class:'bgYellow', val:'88.85'},{class:'bgGreen', val:'100.00'},{class:'bgGreen', val:'100.00'},{class:'bgGreen', val:'100.00'},{class:'bgGreen', val:'100.00'},{class:'bgRed', val:'44.25'}]},
+{parent:'0',ln:'fifo_tb',covs:[{class:'bgYellow', val:'71.22'},{class:'bgGreen', val:'100.00'},{class:'even', val:'--'},{class:'even', val:'--'},{class:'even', val:'--'},{class:'bgRed', val:'42.44'}]},
+{parent:'1',link:'z.htm?f=1&s=95',ln:'delay',covs:[{class:'bgGreen', val:'100.00'},{class:'bgGreen', val:'100.00'},{class:'odd', val:'--'},{class:'odd', val:'--'},{class:'odd', val:'--'},{class:'odd', val:'--'}]},
+{parent:'1',link:'z.htm?f=1&s=96',ln:'dut',covs:[{class:'bgYellow', val:'89.53'},{class:'bgGreen', val:'100.00'},{class:'bgGreen', val:'100.00'},{class:'bgGreen', val:'100.00'},{class:'bgGreen', val:'100.00'},{class:'bgRed', val:'47.65'}]},
+]
+,loctable:{
+headers:['Coverage Type', 'Bins', 'Hits', 'Misses', 'Weight', '% Hit', 'Coverage'],
+totalhits:{class:'odd_r', val:'55.80%'},avgw:{class:'bgYellow', val:'71.22%'},
+data:[
+{link:{class:'odd',val:'s.htm?f=1&s=4,Statements'},tb:{class:'odd_r', val:'52'},cb:{class:'odd_r', val:'52'},ms:{class:'odd_r', val:'0'},wt:{class:'odd_r', val:'1'},hp:{class:'odd_r', val:'100.00%'},cp:{class:'bgGreen', val:'100.00%'}}
+,{link:{class:'even',val:'t.htm?f=1&s=4,Toggles'},tb:{class:'even_r', val:'172'},cb:{class:'even_r', val:'73'},ms:{class:'even_r', val:'99'},wt:{class:'even_r', val:'1'},hp:{class:'even_r', val:'42.44%'},cp:{class:'bgRed', val:'42.44%'}}
+]
+}
+,rectable:{
+headers:['Coverage Type', 'Bins', 'Hits', 'Misses', 'Weight', '% Hit', 'Coverage'],
+totalhits:{class:'odd_r', val:'55.88%'},avgw:{class:'bgYellow', val:'88.85%'},
+data:[
+{link:{class:'odd',val:'Statements'},tb:{class:'odd_r', val:'65'},cb:{class:'odd_r', val:'65'},ms:{class:'odd_r', val:'0'},wt:{class:'odd_r', val:'1'},hp:{class:'odd_r', val:'100.00%'},cp:{class:'bgGreen', val:'100.00%'}}
+,{link:{class:'even',val:'Branches'},tb:{class:'even_r', val:'5'},cb:{class:'even_r', val:'5'},ms:{class:'even_r', val:'0'},wt:{class:'even_r', val:'1'},hp:{class:'even_r', val:'100.00%'},cp:{class:'bgGreen', val:'100.00%'}}
+,{link:{class:'odd',val:'FEC Expressions'},tb:{class:'odd_r', val:'3'},cb:{class:'odd_r', val:'3'},ms:{class:'odd_r', val:'0'},wt:{class:'odd_r', val:'1'},hp:{class:'odd_r', val:'100.00%'},cp:{class:'bgGreen', val:'100.00%'}}
+,{link:{class:'even',val:'FEC Conditions'},tb:{class:'even_r', val:'5'},cb:{class:'even_r', val:'5'},ms:{class:'even_r', val:'0'},wt:{class:'even_r', val:'1'},hp:{class:'even_r', val:'100.00%'},cp:{class:'bgGreen', val:'100.00%'}}
+,{link:{class:'odd',val:'Toggles'},tb:{class:'odd_r', val:'296'},cb:{class:'odd_r', val:'131'},ms:{class:'odd_r', val:'165'},wt:{class:'odd_r', val:'1'},hp:{class:'odd_r', val:'44.25%'},cp:{class:'bgRed', val:'44.25%'}}
+]
+}
+}
+},
+z267:{prod:'Questa',reporttype:'in',scopes:[{s:'176',b:'1',val:'work.fifo_tb'},{link:'z.htm?f=1&s=267',val:'delay'}],lang:'Verilog',src:{z:'../TB/fifo_tb.v'},summaryTables:{loctable:{
+headers:['Coverage Type', 'Bins', 'Hits', 'Misses', 'Weight', '% Hit', 'Coverage'],
+totalhits:{class:'odd_r', val:'100.00%'},avgw:{class:'bgGreen', val:'100.00%'},
+data:[
+{link:{class:'odd',val:'s.htm?f=1&s=267,Statements'},tb:{class:'odd_r', val:'2'},cb:{class:'odd_r', val:'2'},ms:{class:'odd_r', val:'0'},wt:{class:'odd_r', val:'1'},hp:{class:'odd_r', val:'100.00%'},cp:{class:'bgGreen', val:'100.00%'}}
+]
+}
+}
+},
+z2:{prod:'Questa',reporttype:'du',duname:'work.fifo_tb',lang:'Verilog',src:{z:'../TB/fifo_tb.v'},summaryTables:{
+headers:['Statement', 'Toggle'],
+instances:[{parent:'0',ln:'work.fifo_tb',covs:[{class:'bgYellow', val:'71.22'},{class:'bgGreen', val:'100.00'},{class:'bgRed', val:'42.44'}]},
+{parent:'1',link:'z.htm?f=1&s=267',ln:'delay',covs:[{class:'bgGreen', val:'100.00'},{class:'bgGreen', val:'100.00'},{class:'even', val:'--'}]},
+]
+,loctable:{
+headers:['Coverage Type', 'Bins', 'Hits', 'Misses', 'Weight', '% Hit', 'Coverage'],
+totalhits:{class:'odd_r', val:'55.80%'},avgw:{class:'bgYellow', val:'71.22%'},
+data:[
+{link:{class:'odd',val:'s.htm?f=1&s=2,Statements'},tb:{class:'odd_r', val:'52'},cb:{class:'odd_r', val:'52'},ms:{class:'odd_r', val:'0'},wt:{class:'odd_r', val:'1'},hp:{class:'odd_r', val:'100.00%'},cp:{class:'bgGreen', val:'100.00%'}}
+,{link:{class:'even',val:'t.htm?f=1&s=2,Toggles'},tb:{class:'even_r', val:'172'},cb:{class:'even_r', val:'73'},ms:{class:'even_r', val:'99'},wt:{class:'even_r', val:'1'},hp:{class:'even_r', val:'42.44%'},cp:{class:'bgRed', val:'42.44%'}}
+]
+}
+}
+},
+dummyEnd:0
+};
+processSummaryData(g_data);
